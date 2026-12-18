@@ -116,3 +116,137 @@ BUILDING   : Software Projects
 
 </div>
 
+
+<div align="center">
+
+## ▰ ACTIVE MISSIONS ▰
+
+`[ MY DEVELOPMENT PROJECTS ]`
+
+A collection of academic, personal, team and company projects.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / GRIDBALANCE AI
+
+AI-powered demand response for Sri Lanka. Forecasts solar generation and electricity demand 24 hours ahead and detects supply gaps.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-9B7EDE?style=flat-square"/>
+
+<a href="https://github.com/ChathumiEranga/gridbalance-ai">VIEW PROJECT →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / TEAMBYTEBLAZERS
+
+Collaborative Python project developed for the CodeSplash hackathon.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hackathon-FF91C8?style=flat-square"/>
+
+<a href="https://github.com/codesplash26-hackathon/teambyteblazers">VIEW PROJECT →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 03 / AMBRUM HRMS MOBILE
+
+Mobile application development for a Human Resource Management System developed in collaboration with Ambrum Solutions.
+
+**My contribution:** Mobile application development.
+
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Company_Project-9B7EDE?style=flat-square"/>
+
+`PRIVATE REPOSITORY`
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / MY-DAILY
+
+Personal Life Logger Android application with offline functionality.
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+<img src="https://img.shields.io/badge/MVVM-55A6B8?style=flat-square"/>
+
+<a href="https://github.com/ChathumiEranga/MY-DAILY">VIEW PROJECT →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 05 / COVID-19 DATA ANALYSIS
+
+COVID-19 data analysis dashboard using Python, Pandas, Streamlit and Machine Learning.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+<a href="https://github.com/ChathumiEranga/Covid-19-Data-Analysis">VIEW PROJECT →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 06 / STUDENT PERFORMANCE
+
+Jupyter Notebook project focused on student performance data analysis.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+
+<a href="https://github.com/ChathumiEranga/Student-Performance-Analysis">VIEW PROJECT →</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 07 / FLORANEXT
+
+Multi-sided flower selling and delivery platform.
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+
+<a href="https://github.com/ChathumiEranga/FloraNext">VIEW PROJECT →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 08 / LEARNY
+
+Web-based learn-and-earn platform offering IT and programming courses with certification.
+
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web_Development-55A6B8?style=flat-square"/>
+
+<a href="https://github.com/ChathumiEranga/Learny">VIEW PROJECT →</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+`[ 08 PROJECTS LOADED ]`
+
+**MORE PROJECTS · MORE TO EXPLORE**
+
+</div>
+
