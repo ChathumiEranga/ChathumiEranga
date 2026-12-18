@@ -37,6 +37,38 @@
 
 ---
 
+
+<!-- PIXEL NAVIGATION GUIDE -->
+
+<div align="center">
+
+<img
+  src="./assets/pixel-guide.gif"
+  width="144"
+  alt="Animated pixel robot pointing toward the navigation menu"
+/>
+
+<p>
+  <strong>✦ CHOOSE YOUR DESTINATION ✦</strong>
+</p>
+
+<p>
+  <a href="#player-information">[ ABOUT ME ]</a>
+  &nbsp; ✦ &nbsp;
+  <a href="#skill-inventory">[ SKILLS ]</a>
+  &nbsp; ✦ &nbsp;
+  <a href="#active-missions">[ PROJECTS ]</a>
+  &nbsp; ✦ &nbsp;
+  <a href="#activity-monitor">[ ACTIVITY ]</a>
+</p>
+
+<sub>YOUR PIXEL GUIDE WILL SHOW YOU AROUND ♡</sub>
+
+</div>
+
+---
+
+
 <!-- PLAYER INFORMATION -->
 
 <div align="center">
