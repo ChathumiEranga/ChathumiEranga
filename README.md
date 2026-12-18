@@ -23,3 +23,45 @@ Exploring intelligent systems, building software and learning something new ever
 </p>
 
 </div>
+
+
+<div align="center">
+
+## ▰ PLAYER INFORMATION ▰
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+### PLAYER PROFILE
+
+```text
+NAME       : Chathu Era
+ROLE       : CS Undergraduate
+FOCUS      : Artificial Intelligence
+INTEREST   : Software Development
+```
+
+</td>
+<td width="50%">
+
+### CURRENT STATUS
+
+```text
+STATUS     : ONLINE
+LEARNING   : Machine Learning
+EXPLORING  : Multi-Agent AI
+BUILDING   : Software Projects
+```
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+`[ PLAYER 01 ]` · `[ DEVELOPER MODE ]` · `[ LEVEL UP ]`
+
+</div>
