@@ -250,3 +250,55 @@ Web-based learn-and-earn platform offering IT and programming courses with certi
 
 </div>
 
+
+<!-- ================================== -->
+<!--       GITHUB ACTIVITY MONITOR       -->
+<!-- ================================== -->
+
+<div align="center">
+
+## ▰ ACTIVITY MONITOR ▰
+
+`[ LIVE DEVELOPER STATISTICS ]`
+
+</div>
+
+<!-- GITHUB STATISTICS + TOP LANGUAGES -->
+
+<div align="center">
+
+<a href="https://github.com/ChathumiEranga">
+<img height="165" width="49%" src="https://github-readme-stats.vercel.app/api?username=ChathumiEranga&show_icons=true&hide_border=true&bg_color=0B1020&title_color=55E6F2&text_color=E8EDF7&icon_color=B9A0FF" />
+</a>
+<a href="https://github.com/ChathumiEranga">
+<img height="165" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChathumiEranga&layout=compact&langs_count=6&hide_border=true&bg_color=0B1020&title_color=55E6F2&text_color=E8EDF7" />
+</a>
+
+</div>
+
+<!-- CONTRIBUTION STREAK -->
+
+<div align="center">
+
+### ▰ CONTRIBUTION STREAK ▰
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=ChathumiEranga&background=0B1020&border=303B52&stroke=55E6F2&ring=B9A0FF&fire=FF91C8&currStreakNum=E8EDF7&sideNums=E8EDF7&currStreakLabel=55E6F2&sideLabels=929DB2&dates=929DB2" />
+
+</div>
+
+<!-- RECENT ACTIVITY GRAPH -->
+
+<div align="center">
+
+### ▰ RECENT ACTIVITY ▰
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ChathumiEranga&bg_color=0B1020&color=E8EDF7&line=55E6F2&point=FF91C8&area_color=B9A0FF&area=true&hide_border=true&custom_title=Recent%20GitHub%20Activity" />
+
+</div>
+
+<div align="center">
+
+`[ ACTIVITY MONITOR UPDATED ]`
+
+</div>
+
