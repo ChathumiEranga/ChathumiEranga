@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**ChathumiEranga/ChathumiEranga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<!-- PIXEL QUEST HEADER -->
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <strong>🎮 PIXEL QUEST v1.0</strong>
+</p>
+
+# HELLO, WORLD!
+
+### I'M CHATHU.
+
+**Computer Science Undergraduate | AI & Software Development**
+
+Exploring intelligent systems, building software and learning something new every day.
+
+<p>
+  <code>AI / ML</code>
+  <code>Multi-Agent Systems</code>
+  <code>Software Development</code>
+  <code>Data Analysis</code>
+</p>
+
+</div>
